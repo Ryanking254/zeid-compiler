@@ -1,0 +1,32 @@
+var x = 10;
+var y = 20;
+print x + y;
+print x * y - 5;
+
+var a = 1;
+var b = 100;
+while (a < b) {
+    print a;
+    a = a + 1;
+}
+
+var n = 5;
+var fact = 1;
+var i = 1;
+while (i <= n) {
+    fact = fact * i;
+    i = i + 1;
+}
+print fact;
+
+var score = 85;
+if (score >= 90) {
+    print "A";
+} else if (score >= 80) {
+    print "B";
+} else {
+    print "C";
+}
+
+var flag = true;
+print flag && (10 > 5);
